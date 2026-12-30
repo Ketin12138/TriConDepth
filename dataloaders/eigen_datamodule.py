@@ -68,7 +68,7 @@ class EigenDataModule(LightningDataModule):
                 args_labeled.phase = 2
                 self.dataset_labeled = DataLoadPreprocess(args_labeled, 'train', transform=preprocessing_transforms('train'))
 
-                args_unlabeled.filenames_file = 'data_splits/phase1/eigen/yuhua_train_files_with_gt_50%_phase1.txt'
+                args_unlabeled.filenames_file = 'data_splits/phase1/eigen/yuhua_train_files_with_gt_5%_phase1.txt'
                 args_unlabeled.phase = 1
                 self.dataset_unlabeled = DataLoadPreprocess(args_unlabeled, 'train', transform=preprocessing_transforms('train'))
 
