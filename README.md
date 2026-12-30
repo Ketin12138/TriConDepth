@@ -2,7 +2,7 @@
 
 This repository contains the code implementation for the paper **"Leveraging Unlabeled Data via Semi-Supervised Contrastive Learning for Enhanced Monocular Depth Estimation".**
 
-📄 **[Read the paper (Pattern Recognition, 2027 · Available online September 2026)](https://www.sciencedirect.com/science/article/pii/S0031320326019485)**
+📄 **[Read the paper (Pattern Recognition, 2026)](https://www.sciencedirect.com/science/article/pii/S0031320326019485)**
 
 ![Workflow of Our Methods](./Overview.jpg)
 
@@ -156,7 +156,7 @@ We provide [KITTI checkpoints for all four phases on Google Drive](https://drive
 
 ### Training a specific phase
 
-1. [Select the labeled data ratio](#select-the-labeled-data-ratio) in `dataloaders/eigen_datamodule.py`. For Phase 4, check both split paths. The current defaults use 5% for the labeled set and 50% for the unlabeled set. Set both to the same ratio.
+1. [Select the labeled data ratio](#select-the-labeled-data-ratio) in `dataloaders/eigen_datamodule.py`. For Phase 4, check both split paths. The current defaults use 5% for the KITTI and 10% for the NYU V2.
 2. If you are starting from a released checkpoint, download the file listed below and preserve the Google Drive folder structure under the repository root. The example paths use `checkpoints_KITTI_5%/`. For 20% or 50%, change the ratio in the folder name and in `training.work_dir`.
 3. Open the corresponding YAML file in `configs/` and set the indicated field to the checkpoint's local path. The released filenames use `stage`, while the default YAML paths use `phase`. For Phases 3 and 4, also change the top-level setting from `mode: test` to `mode: train` so the model loads the previous checkpoint.
 
