@@ -215,7 +215,7 @@ The script prints the average metrics and saves `result_avg.csv` and `result.csv
 
 We report the KITTI Eigen results from Table 1 of our paper. The label ratio is the fraction of training images with depth annotations. Lower errors (↓) and higher accuracies (↑) indicate better performance.
 
-| Label ratio | Abs Rel ↓ | Sq Rel ↓ | RMSE ↓ | δ₁ ↑ | δ₂ ↑ | Stage 4 checkpoint |
+| Label ratio | Abs Rel ↓ | Sq Rel ↓ | RMSE ↓ | δ₁ ↑ | δ₂ ↑ | Checkpoint |
 | :---: | ---: | ---: | ---: | ---: | ---: | :---: |
 | 5% (1/20) | 0.096 | 0.470 | 3.434 | 0.891 | 0.976 | [Google Drive](https://drive.google.com/file/d/1AB94kNiXTqvLEaJ_1kFPu5gwh068uy_N/view?usp=sharing) |
 | 20% (1/5) | 0.079 | 0.344 | 2.998 | 0.924 | 0.984 | [Google Drive](https://drive.google.com/file/d/1IA2xSFOfBRhkteRfkNjnNBdaGKanj9pf/view?usp=sharing) |
